@@ -32,5 +32,3 @@ Ce projet m’a aidé à pratiquer :
 * La logique de randomisation
 
 
-
-Si tu veux, je peux aussi t’aider à écrire une meilleure description pour GitHub, ou à ajouter un badge, un screenshot, ou une licence.
