@@ -13,11 +13,12 @@ Cela m’a permis de pratiquer les bases du DOM, des événements, et de la stru
 
 📂 Technologies utilisées
 
-* **HTML** — structure de la page
-* **CSS** — styles de base
-* **JavaScript** — logique du générateur
+* HTML — structure de la page
+* CSS — styles de base
+* JavaScript — logique du générateur
 
 📸 Aperçu
+<img width="1530" height="714" alt="image" src="https://github.com/user-attachments/assets/3fa5d261-7bf4-4808-81cc-700907b12826" />
 
 
 
